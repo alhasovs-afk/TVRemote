@@ -2,7 +2,7 @@ import Foundation
 import Combine
 
 @MainActor
-final class SamsungRemote: ObservableObject {
+final class SamsungRemote: NSObject, ObservableObject {
     @Published private(set) var isConnected = false
     @Published private(set) var status = "Не подключён"
 
